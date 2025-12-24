@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            font-size: 50px;
+            color:cyan;
+            margin-left: 30px;
+            text-align: center;
+            width: 800px;
+        }
+        .mat{
+            font-size: 30px;
+            margin-left: 30px;
+            text-align: center;
+            width: 800px;
+        }
+        .subclass{
+            width: 500px;
+            margin-top: 50px;
+            margin-left: 150px;
+            box-shadow: -2px 2px 2px rgb(93, 192, 192);
+            height: 500px;
+            background-color:white;
+        }
+        input{
+            width: 300px;
+            margin-left: 10px;
+            height: 20px;
+        }
+        .cat{
+           margin-left: 20px;
+           font-size: 20px;
+        }
+        button{
+            width: 200px;
+            height: 30px;
+            background-color: green;
+            color: white;
+            margin-left: 150px;
+            margin-top: 30px;
+        }
+        body{
+            background-color: azure;
+        }
+        .rat{
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <div class="main">Doctor Appointment Registration Form</div>
+    <div class="mat">Fill the form to book your Appointment easily</div>
+    <div class="subclass">
+        <label for="name" name="name" class="cat">Patient Name</label>
+        <input type="text"><br><br>
+        <label for="mobile number" class="cat">Mobile Number</label>
+        <input type="tel"><br><br>
+        <label for="email" class="cat">Email</label>
+        <input type="email"><br><br>
+        <label for="selecy doctor" class="cat">Select Doctor</label>
+        <select style="width: 250px; height: 20px;">
+            <option></option>
+            <option>Cardiologist</option>
+            <option>Dentistist</option>
+            <option>Neurologist</option>
+        </select><br><br>
+        <lable for="department" class="cat">Department</lable>
+        <select style="width: 250px; height: 20px;">
+            <option></option>
+            <option>Physical</option>
+            <option>Mental</option>
+        </select><br><br>
+        <label for="date" class="cat">Appointment Date</label>
+        <input type="date"><br><br>
+        <label for="time" class="cat">Preferred Time Slot:</label>
+        <input type="time" style="width: 250px;"><br><br>
+        <label for="problem" class="cat">Problem/Symptoms</label><br><br>
+        <input type="text" style="width: 450px;height: 50px;"><br><br>
+        <div>
+            <button><a href="http://127.0.0.1:3000/endpoint_unsaved/Untitled-6?serverWindowId=fa97ce72-7f44-47bb-affc-61aa0f6e03b6" class="rat" >Appointment</a></button>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
